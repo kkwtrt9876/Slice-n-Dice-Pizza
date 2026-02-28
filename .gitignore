@@ -1,0 +1,12 @@
+# Data files
+*.csv
+*.xlsx
+*.xls
+
+# SQL temp files
+*.sql.bak
+*.sql.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
